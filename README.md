@@ -183,6 +183,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0070-climbing-stairs) |
 | [0233-number-of-digit-one](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0233-number-of-digit-one) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0628-maximum-product-of-three-numbers) |
@@ -231,6 +232,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0070-climbing-stairs) |
 | [0174-dungeon-game](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0198-house-robber) |
@@ -264,6 +266,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0062-unique-paths) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Shortest Path
 |  |
