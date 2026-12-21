@@ -1,20 +1,24 @@
 class Solution {
 public:
     int t[101][101];
-    int fxn(int i, int j){
-        if(i == 0 && j == 0){
-            return 1;
+    int fxn(int m, int n){
+        t[0][0] = 1;
+        for(int i = 0; i <= m; i++){
+            for(int j = 0; j <= n; j++){
+                if(i == 0 && j == 0){
+                    continue;
+                }
+                int up = 0, left = 0;
+                if(i > 0){
+                    up = t[i-1][j];
+                }
+                if(j > 0){
+                    left = t[i][j-1];
+                }
+                t[i][j] = up + left;
+            }
         }
-        if(i < 0 || j < 0){
-            return 0;
-        }
-        if(t[i][j] != -1){
-            return t[i][j];
-        }
-        int up = fxn(i-1, j);
-        int left = fxn(i, j-1);
-        t[i][j] =  left + up;
-        return t[i][j];
+        return t[m][n];
     }
     int uniquePaths(int m, int n) {
         memset(t, -1, sizeof(t));
