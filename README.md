@@ -22,6 +22,7 @@
 ## Array
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0075-sort-colors) |
 | [0130-surrounded-regions](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0174-dungeon-game) |
@@ -121,6 +122,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0200-number-of-islands) |
@@ -233,6 +235,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0070-climbing-stairs) |
 | [0174-dungeon-game](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0198-house-robber) |
