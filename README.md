@@ -39,6 +39,7 @@
 | [0778-swim-in-rising-water](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0827-making-a-large-island) |
 | [0877-stone-game](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0877-stone-game) |
+| [0931-minimum-falling-path-sum](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0931-minimum-falling-path-sum) |
 | [1051-height-checker](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1331-rank-transform-of-an-array](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1331-rank-transform-of-an-array) |
@@ -130,6 +131,7 @@
 | [0733-flood-fill](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0827-making-a-large-island) |
+| [0931-minimum-falling-path-sum](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0931-minimum-falling-path-sum) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -246,6 +248,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0877-stone-game) |
+| [0931-minimum-falling-path-sum](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/0931-minimum-falling-path-sum) |
 | [1012-numbers-with-repeated-digits](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1012-numbers-with-repeated-digits) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1406-stone-game-iii](https://github.com/ManishKumarVerma01290/Leetcode_soln/tree/master/1406-stone-game-iii) |
